@@ -113,7 +113,6 @@ public class Main extends Application {
 	private Label formLabel(String text) {
 		Label label = new Label(text);
 		label.setFont(Font.font("System", FontWeight.BOLD, 14));
-		label.setStyle("-fx-text-fill: #3a2fb0;");
 		return label;
 	}
 
