@@ -1,0 +1,13 @@
+DROP DATABASE IF EXISTS lottodb;
+CREATE DATABASE lottodb;
+USE lottodb;
+
+CREATE TABLE lotto_results (
+	id INT AUTO_INCREMENT PRIMARY KEY,
+	run_number INT NOT NULL,
+	thread_name VARCHAR(50) NOT NULL,
+	numbers VARCHAR(400) NOT NULL,
+	created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+SELECT * FROM lotto_results;
